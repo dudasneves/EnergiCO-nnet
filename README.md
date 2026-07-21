@@ -28,7 +28,6 @@ O objetivo da página é conectar métricas de sustentabilidade (ESG) a conceito
 
 * **HTML5:** Estruturação semântica e organizada do conteúdo da página.
 * **CSS3:** Estilização moderna, layout responsivo e identidade visual alinhada à proposta sustentável.
-* **JavaScript:** Scripts básicos para suporte e comportamento da interface.
 
 >  **Nota do Projeto:** Atualmente, o repositório contém a **página web institucional/apresentação (Front-End)** desenvolvida para a validação da ideia no hackathon.
 
